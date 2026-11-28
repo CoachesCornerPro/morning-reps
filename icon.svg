@@ -1,12 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512.00 512.00" width="512" height="512" role="img" aria-label="Morning Reps">
+  <title>Morning Reps</title>
   <rect width="512" height="512" rx="112" fill="#eee8dc"/>
-  <rect x="40" y="244" width="432" height="24" rx="4" fill="#161513"/>
-  <rect x="176" y="214" width="14" height="84" rx="3" fill="#161513"/>
-  <rect x="322" y="214" width="14" height="84" rx="3" fill="#161513"/>
-  <g stroke="#161513" stroke-width="10">
-    <rect x="141" y="141" width="26" height="230" rx="6" fill="#d13a2c"/>
-    <rect x="101" y="141" width="26" height="230" rx="6" fill="#2355c0"/>
-    <rect x="345" y="141" width="26" height="230" rx="6" fill="#d13a2c"/>
-    <rect x="385" y="141" width="26" height="230" rx="6" fill="#2355c0"/>
-  </g>
+  <rect x="34.57" y="243.58" width="176.59" height="24.83" rx="7.45" fill="#161513"/>
+  <rect x="300.84" y="243.58" width="176.59" height="24.83" rx="7.45" fill="#161513"/>
+  <rect x="211.16" y="248.41" width="89.68" height="15.18" rx="0.00" fill="#161513"/>
+  <rect x="198.74" y="213.23" width="12.42" height="85.54" rx="2.07" fill="#161513"/>
+  <rect x="300.84" y="213.23" width="12.42" height="85.54" rx="2.07" fill="#161513"/>
+  <rect x="318.77" y="149.08" width="34.49" height="213.84" rx="5.52" fill="#d13a2c" stroke="#161513" stroke-width="8.97"/>
+  <rect x="158.74" y="149.08" width="34.49" height="213.84" rx="5.52" fill="#d13a2c" stroke="#161513" stroke-width="8.97"/>
+  <rect x="358.78" y="149.08" width="34.49" height="213.84" rx="5.52" fill="#2355c0" stroke="#161513" stroke-width="8.97"/>
+  <rect x="118.73" y="149.08" width="34.49" height="213.84" rx="5.52" fill="#2355c0" stroke="#161513" stroke-width="8.97"/>
+  <rect x="398.79" y="149.08" width="34.49" height="213.84" rx="5.52" fill="#f2b705" stroke="#161513" stroke-width="8.97"/>
+  <rect x="78.72" y="149.08" width="34.49" height="213.84" rx="5.52" fill="#f2b705" stroke="#161513" stroke-width="8.97"/>
 </svg>

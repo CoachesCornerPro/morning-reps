@@ -1,6 +1,6 @@
 // Offline support. Pages: network first, fall back to cache. Assets: cache first.
 // Bump CACHE when the caching rules change; hashed build assets refresh on their own.
-const CACHE = 'morning-reps-v1'
+const CACHE = 'morning-reps-v2'
 const SHELL = ['/', '/manifest.webmanifest', '/icon-192.png', '/icon-512.png', '/apple-touch-icon.png', '/icon.svg']
 
 self.addEventListener('install', (event) => {
